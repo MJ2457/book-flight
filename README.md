@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# book-flight
+Landing page for flight booking.
+>>>>>>> bf8fcbf2e4f7c342c7b4c87968b48726c7d458fe
